@@ -43,12 +43,8 @@ When I'm not writing TypeScript and C#, I'm usually tinkering with retro hardwar
 | **[Pokémon Stadium Recomp](https://github.com/exusxt/PokemonStadiumRecomp)** | Android fork of [PokemonStadiumRecomp](https://github.com/bearfeet0511/PokemonStadiumRecomp) with a dual-screen battle panel for the AYN Thor and five languages. Needs your own US v1.0 ROM. `C++` · `GPL-3.0` | [Repo](https://github.com/exusxt/PokemonStadiumRecomp) |
 | **[NVtopps Log Disabler](https://github.com/exusxt/nvtopps_log_disabler)** | Small Windows tool that turns the faulty NVIDIA `_nvtopps` logging off or on again, to stop it wearing out your SSD. `C` · `MIT` | [Repo](https://github.com/exusxt/nvtopps_log_disabler) |
 | **[ARM64onX86](https://github.com/exusxt/ARM64onX86)** | Run Windows 11 ARM64 virtual machines on x86 PCs, built around QEMU. `MIT` | [Repo](https://github.com/exusxt/ARM64onX86) |
-| **[Licensado](https://github.com/exusxt/Licensado)** | Software licensing and copy protection system. `MIT` | [Repo](https://github.com/exusxt/Licensado) |
-| **[VeloxTIFF](https://github.com/exusxt/VeloxTIFF)** | A fast TIFF image handling library. `MIT` | [Repo](https://github.com/exusxt/VeloxTIFF) |
 | **[Charm Video Downloader](https://github.com/exusxt/Charm-Video-Downloader)** | C# tool that downloads videos from various sites. `C#` | [Repo](https://github.com/exusxt/Charm-Video-Downloader) |
 | **[CVD WPF](https://github.com/exusxt/CVD_WPF)** | WPF front-end for the Charm video downloader. `C#` · `WPF` · `MIT` | [Repo](https://github.com/exusxt/CVD_WPF) |
-| **[CVPG Console](https://github.com/exusxt/CVPG_console)** | Console build of the Charm video downloader tooling. `MIT` | [Repo](https://github.com/exusxt/CVPG_console) |
-| **[Realmates MM List](https://github.com/exusxt/realmates-mm-list)** | A list project for Realmates MM. | [Repo](https://github.com/exusxt/realmates-mm-list) |
 
 ### Tech stack
 
